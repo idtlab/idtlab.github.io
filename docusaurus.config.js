@@ -169,6 +169,11 @@ const config = {
             position: "left",
           },
           {
+            to: "/calendar",
+            label: "Calendar",
+            position: "left",
+          },
+          {
             to: "/opportunities",
             label: "Opportunities",
             position: "left",
