@@ -1,0 +1,151 @@
+.input {
+  background-color: var(--ifm-color-gray-100);
+  border-radius: 999rem;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  padding: 0.75em 1em;
+  width: 100%;
+}
+
+[data-theme="dark"] .input {
+  background-color: var(--ifm-color-gray-900);
+  color: var(--ifm-font-color-base);
+}
+
+.toolbar {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+}
+
+.count,
+.toggle {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.toggle {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Category colors */
+.conference {
+  --cfp-color: var(--ifm-color-primary);
+}
+.journal {
+  --cfp-color: #b45309;
+}
+.workshop {
+  --cfp-color: #047857;
+}
+
+.grid {
+  --fc-border-color: var(--ifm-color-emphasis-300);
+  --fc-today-bg-color: var(--ifm-color-emphasis-100);
+  --fc-button-bg-color: var(--ifm-color-primary);
+  --fc-button-border-color: var(--ifm-color-primary);
+  --fc-button-hover-bg-color: var(--ifm-color-primary-dark);
+  --fc-button-hover-border-color: var(--ifm-color-primary-dark);
+  --fc-button-active-bg-color: var(--ifm-color-primary-darker);
+  --fc-button-active-border-color: var(--ifm-color-primary-darker);
+  --fc-page-bg-color: var(--ifm-background-color);
+  --fc-neutral-bg-color: var(--ifm-color-emphasis-100);
+}
+
+/* Undo Infima's global table styles, which break FullCalendar's layout. */
+.grid :global(table) {
+  border-collapse: collapse;
+  display: table;
+  margin: 0;
+  overflow: visible;
+  width: 100%;
+}
+
+.grid :global(tr),
+.grid :global(tr:nth-child(2n)) {
+  background-color: transparent;
+  border: 0;
+}
+
+.grid :global(th),
+.grid :global(td) {
+  padding: 0;
+}
+
+.grid :global(.fc-toolbar-title) {
+  font-size: 1.25rem;
+}
+
+.grid :global(.fc-daygrid-day-number),
+.grid :global(.fc-col-header-cell-cushion) {
+  color: inherit;
+}
+
+.event {
+  background-color: var(--cfp-color) !important;
+  border-color: var(--cfp-color) !important;
+  color: #fff !important;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.event :global(.fc-event-title),
+.event :global(.fc-event-time) {
+  color: #fff;
+}
+
+.event :global(.fc-daygrid-event-dot) {
+  border-color: #fff;
+}
+
+.gridFallback {
+  align-items: center;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  display: flex;
+  height: 32rem;
+  justify-content: center;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  display: table;
+  width: 100%;
+}
+
+.fullName {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8rem;
+}
+
+.badge {
+  border: 1px solid var(--cfp-color);
+  border-radius: 999rem;
+  color: var(--cfp-color);
+  font-size: 0.75rem;
+  padding: 0.1em 0.6em;
+  white-space: nowrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.soon {
+  color: var(--ifm-color-danger);
+  font-weight: 600;
+}
+
+.past {
+  opacity: 0.55;
+}
+
+.pastEvent {
+  opacity: 0.45;
+}
