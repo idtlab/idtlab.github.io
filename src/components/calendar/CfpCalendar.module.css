@@ -145,3 +145,7 @@
 .past {
   opacity: 0.55;
 }
+
+.pastEvent {
+  opacity: 0.45;
+}
