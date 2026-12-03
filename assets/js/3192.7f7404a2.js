@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkidt)?globalThis.webpackChunkidt:globalThis.webpackChunkidt=[]).push([[3192],{3192(a,e,i){i.d(e,{createArchitectureServices:()=>r.S});var r=i(4549);i(184)}}]);

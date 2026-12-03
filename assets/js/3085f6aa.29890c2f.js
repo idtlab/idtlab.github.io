@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkidt)?globalThis.webpackChunkidt:globalThis.webpackChunkidt=[]).push([[901],{9064(s){s.exports=JSON.parse('{"name":"docusaurus-plugin-content-blog","id":"newsletter"}')}}]);

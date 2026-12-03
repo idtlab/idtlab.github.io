@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkidt)?globalThis.webpackChunkidt:globalThis.webpackChunkidt=[]).push([[7684],{2623(a){a.exports=JSON.parse('{"metadata":{"permalink":"/newsletter","page":1,"postsPerPage":10,"totalPages":1,"totalCount":0,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
