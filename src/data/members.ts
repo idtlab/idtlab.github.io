@@ -114,7 +114,7 @@ type: "previous",
 {
   name: "Olivia Maynard",
   lastName: "Maynard",
-  title: "Master's Student",
+  title: "PhD Student",
   advisor: "Prof. Suren Byna",
   image: require("@site/static/img/members/maynard.jpg").default,
   links: {
