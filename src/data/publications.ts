@@ -3,6 +3,25 @@ import { ProjectId, Publication, PublicationTag } from "../types";
 const publications: Publication[] = [
 
 {
+    "authors": [
+        "J. L. Bez",
+        "H. Tang",
+        "W. Zhang",
+        "C. Wang",
+        "N. Lewis",
+        "A. A. R. Islam",
+        "S. Byna"
+    ],
+    "title": "Proactive data containers (PDC): A composable object-focused data management services framework",
+    "venue": "Journal of Parallel and Distributed Computing (JPDC), Vol. 221, Article 105388",
+    "type": "Journal",
+    "date": "December, 2026",
+    "tags": ["PDC", "Data Management", "HPC"],
+    "links": {
+        "paper": "https://doi.org/10.1016/j.jpdc.2026.105388"
+    }
+},
+{
   "authors": [
     "W. Brewer", "K. Maheshwari", "Q. Liu", "S. R. Wilkinson", "B. Cirou",
     "G. Gil", "J. L. Bez", "K. Hiniduma", "S. Byna"
