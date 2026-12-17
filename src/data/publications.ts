@@ -22,6 +22,22 @@ const publications: Publication[] = [
     }
 },
 {
+    "authors": [
+        "O. Maynard",
+        "S. Byna",
+        "N. Dryden",
+        "H. Devarajan"
+    ],
+    "title": "Evolution in Scientific Deep Learning: A Data-centric Study",
+    "venue": "SC26-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+    "type": "Workshop",
+    "date": "November, 2026",
+    "tags": ["I/O", "I/O Optimization", "Deep Learning", "HPC"],
+    "links": {
+        "extended abstract": "https://drive.google.com/file/d/1psTvtzmFAru3rWWDZwfYyZeDD2nBMe9y/view"
+    }
+},
+{
   "authors": [
     "W. Brewer", "K. Maheshwari", "Q. Liu", "S. R. Wilkinson", "B. Cirou",
     "G. Gil", "J. L. Bez", "K. Hiniduma", "S. Byna"
