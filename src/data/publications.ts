@@ -1,6 +1,19 @@
 import { ProjectId, Publication, PublicationTag } from "../types";
 
 const publications: Publication[] = [
+{
+    "authors": [
+        "N. Lewis",
+        "A. A. R. Islam",
+        "S. Byna"
+    ],
+    "title": "Data Flyway: In-flight Processing for Object-centric HPC Data Management",
+    "venue": "IPDPS 2027",
+    "type": "Conference",
+    "date": "2027",
+    "tags": ["PDC", "Data Management", "HPC"],
+    "links": {}
+},
 
 {
     "authors": [
