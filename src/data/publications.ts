@@ -3,6 +3,23 @@ import { ProjectId, Publication, PublicationTag } from "../types";
 const publications: Publication[] = [
 {
     "authors": [
+        "C. Wang",
+        "S. Neuwirth",
+        "S. Byna",
+        "S. Ibrahim"
+    ],
+    "title": "Storage Systems and I/O for Emerging Workloads on HPC Systems (Dagstuhl Seminar 26032)",
+    "venue": "Dagstuhl Reports, Vol. 16, Issue 1, pp. 51-142",
+    "type": "Technical Report",
+    "date": "December, 2026",
+    "tags": ["Storage", "I/O", "Parallel I/O", "HPC"],
+    "links": {
+        "doi": "https://doi.org/10.4230/DagRep.16.1.51",
+        "pdf": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume16/issue01/26032/DagRep.16.1.51/DagRep.16.1.51.pdf"
+    }
+},
+{
+    "authors": [
         "N. Lewis",
         "A. A. R. Islam",
         "S. Byna"
