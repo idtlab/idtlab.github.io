@@ -201,6 +201,10 @@ const config = {
             position: "right",
             items: [
               {
+                label: "AIDRIN",
+                href: "https://aidrin.org",
+              },
+              {
                 label: "PDC",
                 href: "https://github.com/hpc-io/pdc",
               },
@@ -211,6 +215,10 @@ const config = {
               {
                 label: "Drishti",
                 href: "https://github.com/hpc-io/drishti",
+              },
+              {
+                label: "FasTensor",
+                href: "https://sdm.lbl.gov/fastensor/",
               },
             ]
             
